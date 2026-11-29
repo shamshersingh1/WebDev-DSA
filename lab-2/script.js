@@ -24,7 +24,6 @@ subElem.addEventListener('click',function(){
 let listToDoElement=document.getElementById("listTodo");
 let listFragmentElement=document.createDocumentFragment();
 function renderElement(){
-
 for(let i=0;i<todoList.length;i++){
     listToDoElement.innerHTML="";
     let displayTitle=todoList[i].title;
@@ -34,15 +33,12 @@ for(let i=0;i<todoList.length;i++){
     let titlePara=document.createElement("p");
     let descriptionPara=document.createElement("p");
     let datePara=document.createElement("p");
-
     titlePara.textContent=displayTitle;
     descriptionPara.textContent=displayDescription;
     datePara.textContent=displayDate;
-
     let removeElement=document.createElement("button");
     removeElement.textContent("remove");
     removeElement.addEventListener('click',function(){
-
     });
     divElement.append(titlePara,descriptionPara,datePara,removeElement);
     listFragmentElement.appendChild(divElement);
