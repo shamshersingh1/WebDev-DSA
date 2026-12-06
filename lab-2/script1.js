@@ -3,11 +3,8 @@ let titleElement = document.getElementById("title");
 let descriptionElement = document.getElementById("description");
 let dateElement = document.getElementById("date");
 let submitElement = document.getElementById("addTodo");
-
 let todoList = [];
-
 let listToDoElement = document.getElementById("listTodo");
-
 submitElement.addEventListener('click', function () {
     let title = titleElement.value;
     let description = descriptionElement.value;

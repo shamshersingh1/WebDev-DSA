@@ -13,7 +13,7 @@ addElem.addEventListener('click', function() {
         selectedElem.style.backgroundColor = "";
         selectedElem.style.color = "";
     }
-    selectedElem = addElem;
+    selectedElem = addElem; //selectedElem==addElem
     selectedOperator = addElem.textContent;
     addElem.style.backgroundColor = "blue";
     addElem.style.color = "white";
